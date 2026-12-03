@@ -1,5 +1,5 @@
 {
-  "crawlTimestamp": "2026-12-02T06:42:54.208Z",
+  "crawlTimestamp": "2026-12-03T11:05:52.787Z",
   "root": "https://education.ufl.edu/",
   "subsiteCount": 38,
   "subsites": [
@@ -835,6 +835,13 @@
       "isLive": true,
       "pages": [
         {
+          "path": "/university-scholars-program-application/",
+          "title": "University Scholars Program Application 2027-2028",
+          "url": "https://education.ufl.edu/student-services/university-scholars-program-application/",
+          "isLive": true,
+          "outboundLinks": []
+        },
+        {
           "path": "/clinical-experiences/clinical-edugator-of-the-year/",
           "title": "Clinical “EduGator” of the Year",
           "url": "https://education.ufl.edu/student-services/clinical-experiences/clinical-edugator-of-the-year/",
@@ -1552,13 +1559,6 @@
           "path": "/brand/",
           "title": "Brand Resources",
           "url": "https://education.ufl.edu/helpdesk/brand/",
-          "isLive": true,
-          "outboundLinks": []
-        },
-        {
-          "path": "/form/",
-          "title": "Form",
-          "url": "https://education.ufl.edu/helpdesk/form/",
           "isLive": true,
           "outboundLinks": []
         },
