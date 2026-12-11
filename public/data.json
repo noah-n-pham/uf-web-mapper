@@ -1,5 +1,5 @@
 {
-  "crawlTimestamp": "2026-12-10T00:00:29.412Z",
+  "crawlTimestamp": "2026-12-11T02:28:00.757Z",
   "root": "https://education.ufl.edu/",
   "subsiteCount": 38,
   "subsites": [
@@ -834,6 +834,20 @@
       "detectionConfidence": "high",
       "isLive": true,
       "pages": [
+        {
+          "path": "/teacher-professional-development/",
+          "title": "Teacher Professional Development",
+          "url": "https://education.ufl.edu/student-services/teacher-professional-development/",
+          "isLive": true,
+          "outboundLinks": []
+        },
+        {
+          "path": "/teacher-certification/",
+          "title": "Teacher Certification",
+          "url": "https://education.ufl.edu/student-services/teacher-certification/",
+          "isLive": true,
+          "outboundLinks": []
+        },
         {
           "path": "/university-scholars-program-application/",
           "title": "University Scholars Program Application 2027-2028",
