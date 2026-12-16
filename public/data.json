@@ -1,5 +1,5 @@
 {
-  "crawlTimestamp": "2026-12-15T06:18:15.620Z",
+  "crawlTimestamp": "2026-12-16T04:14:35.552Z",
   "root": "https://education.ufl.edu/",
   "subsiteCount": 38,
   "subsites": [
@@ -834,6 +834,13 @@
       "detectionConfidence": "high",
       "isLive": true,
       "pages": [
+        {
+          "path": "/teacher-professional-development/certification-courses/",
+          "title": "Course Options to Satisfy FLDOE Professional Certification Requirements",
+          "url": "https://education.ufl.edu/student-services/teacher-professional-development/certification-courses/",
+          "isLive": true,
+          "outboundLinks": []
+        },
         {
           "path": "/teacher-professional-development/",
           "title": "Teacher Professional Development",
@@ -4535,13 +4542,6 @@
           "outboundLinks": []
         },
         {
-          "path": "/prospective-students/reading-endorsement/faq/",
-          "title": "Frequently Asked Questions",
-          "url": "https://education.ufl.edu/reading-education/prospective-students/reading-endorsement/faq/",
-          "isLive": true,
-          "outboundLinks": []
-        },
-        {
           "path": "/prospective-students/masters/faq/",
           "title": "Frequently Asked Questions",
           "url": "https://education.ufl.edu/reading-education/prospective-students/masters/faq/",
@@ -4552,13 +4552,6 @@
           "path": "/prospective-students/masters/application-instructions/",
           "title": "Application Instructions",
           "url": "https://education.ufl.edu/reading-education/prospective-students/masters/application-instructions/",
-          "isLive": true,
-          "outboundLinks": []
-        },
-        {
-          "path": "/prospective-students/reading-endorsement/application-instructions/",
-          "title": "Application Instructions",
-          "url": "https://education.ufl.edu/reading-education/prospective-students/reading-endorsement/application-instructions/",
           "isLive": true,
           "outboundLinks": []
         },
@@ -4622,13 +4615,6 @@
           "path": "/prospective-students/specialist/",
           "title": "Specialist(Ed.S.)",
           "url": "https://education.ufl.edu/reading-education/prospective-students/specialist/",
-          "isLive": true,
-          "outboundLinks": []
-        },
-        {
-          "path": "/prospective-students/reading-endorsement/",
-          "title": "Reading Endorsement and Certification (Online &amp; On campus)",
-          "url": "https://education.ufl.edu/reading-education/prospective-students/reading-endorsement/",
           "isLive": true,
           "outboundLinks": []
         },
