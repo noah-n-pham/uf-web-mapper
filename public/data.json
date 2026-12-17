@@ -1,5 +1,5 @@
 {
-  "crawlTimestamp": "2026-12-16T19:24:50.077Z",
+  "crawlTimestamp": "2026-12-17T15:44:18.012Z",
   "root": "https://education.ufl.edu/",
   "subsiteCount": 38,
   "subsites": [
@@ -3447,9 +3447,9 @@
           "outboundLinks": []
         },
         {
-          "path": "/admissions/doctoral-degrees-phd-edd/",
+          "path": "/admissions/phd-application-directions/",
           "title": "Ph.D. Application Directions",
-          "url": "https://education.ufl.edu/school-teaching-learning/admissions/doctoral-degrees-phd-edd/",
+          "url": "https://education.ufl.edu/school-teaching-learning/admissions/phd-application-directions/",
           "isLive": true,
           "outboundLinks": []
         },
