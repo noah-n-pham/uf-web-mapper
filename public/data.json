@@ -1,5 +1,5 @@
 {
-  "crawlTimestamp": "2026-12-20T15:10:36.808Z",
+  "crawlTimestamp": "2026-12-21T18:47:00.409Z",
   "root": "https://education.ufl.edu/",
   "subsiteCount": 38,
   "subsites": [
@@ -3426,9 +3426,9 @@
       "isLive": true,
       "pages": [
         {
-          "path": "/admission-information-for-certificate-programs/",
+          "path": "/graduate-certificate-application-directions/",
           "title": "Certificate Admission Information",
-          "url": "https://education.ufl.edu/school-teaching-learning/admission-information-for-certificate-programs/",
+          "url": "https://education.ufl.edu/school-teaching-learning/graduate-certificate-application-directions/",
           "isLive": true,
           "outboundLinks": []
         },
@@ -3440,9 +3440,9 @@
           "outboundLinks": []
         },
         {
-          "path": "/admissions/master-arts-education-admissions/",
+          "path": "/admissions/mae-application-directions/",
           "title": "Master’s Degrees Application Instructions",
-          "url": "https://education.ufl.edu/school-teaching-learning/admissions/master-arts-education-admissions/",
+          "url": "https://education.ufl.edu/school-teaching-learning/admissions/mae-application-directions/",
           "isLive": true,
           "outboundLinks": []
         },
